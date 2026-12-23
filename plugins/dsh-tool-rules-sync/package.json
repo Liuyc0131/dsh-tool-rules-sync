@@ -1,0 +1,31 @@
+{
+  "name": "@local/dsh-tool-rules-sync",
+  "description": "多 AI（Codex / Antigravity / DSH）全局规则同步插件，支持缺省优先路径发现、语义合并辅助、区块同步与备份",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./lib/index.js",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./lib/index.js",
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/*.js",
+    "src/*.ts",
+    "cordis.patch.yml",
+    "README.md",
+    "examples"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/rules-sync.mjs"
+  },
+  "license": "MIT"
+}

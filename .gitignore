@@ -1,0 +1,11 @@
+# 官方克隆源码仓库（独立 Git 仓库，不纳入本工作区提交）
+deepseek-harness/
+
+# 依赖与构建缓存
+node_modules/
+*.log
+
+# 自动备份与系统临时文件
+*.bak
+.DS_Store
+Thumbs.db
